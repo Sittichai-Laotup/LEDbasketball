@@ -104,27 +104,27 @@
             <!-- Steps of transfer (Static Visual Blocks) -->
             <div class="space-y-4">
 
-                <!-- Step 1.1: Central Fund (ผอ.) to Ook -->
-                <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 p-4 rounded-2xl border border-slate-100 bg-slate-50/50 hover:bg-violet-50/10 transition-all duration-150">
+                <!-- Step 1.1: Central Fund (ผอ.) Direct to Contractor -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 p-4 rounded-2xl border border-amber-100 bg-amber-50/20 hover:bg-amber-50/40 transition-all duration-150">
                     <div class="flex items-start gap-3">
                         <div class="p-1.5 bg-amber-50 text-amber-700 rounded-lg border border-amber-100">
-                            <!-- Arrow Inflow Icon -->
+                            <!-- Direct Check/Payment Icon -->
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path>
                             </svg>
                         </div>
                         <div>
                             <div class="flex flex-wrap items-center gap-1.5">
-                                <span class="text-[10px] bg-amber-100 text-amber-800 border border-amber-200 px-2 py-0.5 rounded-md font-bold">โอนเงินกองกลาง</span>
+                                <span class="text-[10px] bg-amber-100 text-amber-800 border border-amber-200 px-2 py-0.5 rounded-md font-bold">ผอ.จ่ายตรงผู้รับเหมา</span>
                                 <span class="text-xs text-slate-400 font-medium">ขั้นตอนที่ 1 (ก)</span>
                             </div>
-                            <h3 class="text-sm font-bold text-slate-800 mt-1">เงินค้างที่ ผอ. โรงเรียน ➔ โอนให้อุ๊ก</h3>
-                            <p class="text-xs text-slate-400">เงินสนับสนุนบริจาคส่วนที่ ผอ. โรงเรียน ถือสำรองไว้ในระบบ (ปรับปรุงยอดใหม่)</p>
+                            <h3 class="text-sm font-bold text-slate-800 mt-1">ผอ. โรงเรียน ➔ จ่ายตรงให้ผู้รับเหมา</h3>
+                            <p class="text-xs text-slate-400">เงินสนับสนุนในส่วนของ ผอ. จ่ายตรงเข้าบิลผู้รับเหมาตามระบบโรงเรียน</p>
                         </div>
                     </div>
                     <div class="flex items-center justify-between sm:justify-end gap-4 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-100">
-                        <span class="text-xs text-slate-400">ยอดเงินโอน</span>
-                        <span class="text-base font-extrabold text-violet-950">9,500.00 บาท</span>
+                        <span class="text-xs text-slate-400">ยอดเงินจ่ายตรง</span>
+                        <span class="text-base font-extrabold text-amber-700">9,500.00 บาท</span>
                     </div>
                 </div>
 
@@ -132,6 +132,7 @@
                 <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 p-4 rounded-2xl border border-slate-100 bg-slate-50/50 hover:bg-violet-50/10 transition-all duration-150">
                     <div class="flex items-start gap-3">
                         <div class="p-1.5 bg-amber-50 text-amber-700 rounded-lg border border-amber-100">
+                            <!-- Arrow Inflow Icon -->
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
                             </svg>
@@ -238,7 +239,7 @@
                     </div>
                     <div>
                         <h2 class="text-lg font-bold">💰 สรุปเงินฝากและเคลียร์หนี้สินในมืออุ๊ก</h2>
-                        <p class="text-xs text-violet-200">ยอดกระแสเงินสดสุดท้ายที่จะใช้จ่ายชำระกับทางร้านค้าจริง</p>
+                        <p class="text-xs text-violet-200">ยอดกระแสเงินสดสุดท้ายที่จะใช้จ่ายชำระกับทางผู้รับเหมาจริง</p>
                     </div>
                 </div>
 
@@ -247,8 +248,8 @@
                     
                     <div>
                         <p class="text-xs text-violet-200 leading-relaxed mb-4">
-                            หลังจากที่รวบรวมยอดเงินฝากบริจาคเดิมทั้งหมด และหักล้างหนี้สินจากการร่วมหารส่วนต่างรายคนแล้ว 
-                            เงินจะรวบรวมสำเร็จอยู่ในบัญชีเหรัญญิกกลางของ <strong>"อุ๊ก"</strong> เพื่อเตรียมส่งโอนจ่ายตรงให้ร้านค้าตามเป้าหมายของทางโรงเรียนครับ
+                            หลังจากรวบรวมยอดบริจาคสะสมเดิมทั้งหมด และหักล้างหนี้สินจากการร่วมหารส่วนต่างรายบุคคลแล้ว 
+                            เงินบริจาคส่วนกลางทั้งหมดจะไหลมารวมศูนย์สำเร็จอยู่ในบัญชีเหรัญญิกกลางของ <strong>"อุ๊ก"</strong> และอุ๊กจะรับหน้าที่ชำระส่วนต่างแก่ผู้รับเหมาโดยตรงครับ
                         </p>
                         
                         <div class="space-y-2 text-xs">
@@ -267,23 +268,23 @@
                         </div>
                     </div>
 
-                    <!-- Live Balance Monitor Panel (Fully Loaded) -->
+                    <!-- Balance Monitor Panel -->
                     <div class="bg-black/25 backdrop-blur-md p-5 rounded-2xl border border-white/10 text-center relative">
-                        <span class="text-[10px] font-bold text-violet-300 uppercase tracking-widest block mb-1">ยอดเงินสดเคลียร์หนี้ในมืออุ๊กสุทธิ</span>
+                        <span class="text-[10px] font-bold text-violet-300 uppercase tracking-widest block mb-1">ยอดเงินสดในมืออุ๊กเพื่อจ่ายผู้รับเหมางวดสุดท้าย</span>
                         
                         <!-- Dynamic Big Amount -->
                         <div class="text-3xl sm:text-4xl font-black text-yellow-300 drop-shadow mb-1" id="live_balance">
-                            25,000.00 บาท
+                            15,500.00 บาท
                         </div>
                         
-                        <!-- Progress bar at 100% -->
+                        <!-- Progress bar -->
                         <div class="w-full bg-white/10 h-2.5 rounded-full mt-3 overflow-hidden">
                             <div class="bg-gradient-to-r from-yellow-300 to-emerald-400 h-full rounded-full transition-all duration-500" style="width: 100%;"></div>
                         </div>
 
                         <!-- Live Status Badge -->
                         <div class="mt-4 px-3 py-1 bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[11px] font-bold rounded-lg inline-block">
-                            🎉 ยอดรวบรวมเสร็จสมบูรณ์ 100% ครบถ้วน!
+                            🎉 ยอดรวบรวมเสร็จสมบูรณ์ 100% พร้อมโอนจ่าย!
                         </div>
                     </div>
 
@@ -291,8 +292,8 @@
 
                 <!-- Calculation Math Breakdown Info block -->
                 <div class="mt-6 p-4 bg-white/5 rounded-xl border border-white/5 text-xs text-violet-200">
-                    <span class="font-semibold text-white">🧮 สูตรสมการทางการเงินจริง:</span> 
-                    <span>(ยอดตั้งต้นอุ๊ก 9,313.00 บ.) + (ยอดรับคลังกลาง ผอ. 9,500.00 บ. + พละ 2,000.00 บ.) + (ยอดรับพอต 3,307.00 บ.) + (ยอดรับดล 1,807.00 บ.) - (ยอดจ่ายคืนให้ชัย 927.00 บ.) = <strong class="text-white">25,000.00 บาทถ้วน</strong> เพื่อนำไปจ่ายส่วนที่เหลือที่ค้างกับร้านค้า</span>
+                    <span class="font-semibold text-white">🧮 สูตรสมการกระแสเงินสดจริง:</span> 
+                    <span>(ยอดตั้งต้นอุ๊ก 9,313.00 บ.) + (ยอดรับพละ 2,000.00 บ.) + (ยอดรับพอต 3,307.00 บ.) + (ยอดรับดล 1,807.00 บ.) - (ยอดจ่ายคืนให้ชัย 927.00 บ.) = <strong class="text-white">15,500.00 บาทถ้วน</strong> เพื่อนำไปโอนจ่ายผู้รับเหมาเป็นงวดสุดท้าย (เมื่อรวมกับที่ ผอ. สั่งจ่ายตรงไป 9,500.00 บ. จะครบค่าจ้างผู้รับเหมา 25,000.00 บ. พอดี)</span>
                 </div>
             </div>
         </section>
